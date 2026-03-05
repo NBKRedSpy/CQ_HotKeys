@@ -4,6 +4,7 @@ Adds hotkeys to the game similar to other card based games.
  
 Note that this uses the well known BepInEx mod loader and is required by this mod to run.  See the [font=Courier New]installation[/font] section.
  
+[img]https://github.com/NBKRedSpy/CQ_Hotkeys/media/HotkeyExample.png[/img]
  
 Hotkeys are listed in [font=Courier New]Hotkeys Configuration[/font] section below.
  

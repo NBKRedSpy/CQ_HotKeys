@@ -1,0 +1,1 @@
+& "C:\src\Utility\MarkdownToNexusMods\MarkdownToNexusMods\bin\Release\net8.0\MarkdownToNexusMods.exe" -i ReadMe.md -o NexusModsReadMe.txt -b "https://github.com/NBKRedSpy/CQ_Hotkeys"
