@@ -63,16 +63,19 @@ See https://github.com/NBKRedSpy/BepInExInstaller?tab=readme-ov-file#finding-the
 Download BepInEx https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip
 
 Extract the zip file and place the contents in the game's install folder.
-**Important:** Make sure the BepInEx folder is in the same folder as the game's executable.  
-It must *not* be in a sub folder such as `./BepInEx_win_x64_5.4.23.5/BepInEx`.  This is a common install issue.
 
-Run the game once to generate the necessary configuration files and folders within the `BepInEx` directory.
+> **Important:** Make sure the BepInEx folder is in the same folder as the game's executable.  
+> If unzipped correctly, there will be a `<game folder>/BepInEx/core` folder.
+> A common mistake is to use the zip's default folder and not the BepInEx folder *inside* of the zip.  Ex: `<game folder>/BepInEx_win_x64_5.4.23.5/BepInEx` is incorrect.  
+
+Run the game once to generate the necessary configuration files and folders within the `BepInEx` directory.  
 
 ## Mod Installation
 
 1.  Download the latest `HotKeys.zip` release.  
 2.  Extract the zip file.
 3.  Place the `HotKeys` folder into the `BepInEx\plugins` folder.
+    * The plugins folder will not exist until the game is run and exited after installing BepInEx.
 
 # Enjoy my mods?
 If you enjoy my mods and want to buy me a coffee, check out my [Ko-Fi](https://ko-fi.com/nbkredspy71915) page.

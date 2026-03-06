@@ -92,8 +92,11 @@ See [url=https://github.com/NBKRedSpy/BepInExInstaller?tab=readme-ov-file#findin
 Download BepInEx [url=https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip]https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip[/url]
  
 Extract the zip file and place the contents in the game's install folder.
+[quote]
 [b]Important:[/b] Make sure the BepInEx folder is in the same folder as the game's executable.
-It must [i]not[/i] be in a sub folder such as [font=Courier New]./BepInEx_win_x64_5.4.23.5/BepInEx[/font].  This is a common install issue.
+If unzipped correctly, there will be a [font=Courier New]<game folder>/BepInEx/core[/font] folder.
+A common mistake is to use the zip's default folder and not the BepInEx folder [i]inside[/i] of the zip.  Ex: [font=Courier New]<game folder>/BepInEx_win_x64_5.4.23.5/BepInEx[/font] is incorrect.
+[/quote]
  
 Run the game once to generate the necessary configuration files and folders within the [font=Courier New]BepInEx[/font] directory.
  
@@ -102,6 +105,9 @@ Run the game once to generate the necessary configuration files and folders with
 [*]Download the latest [font=Courier New]HotKeys.zip[/font] release.
 [*]Extract the zip file.
 [*]Place the [font=Courier New]HotKeys[/font] folder into the [font=Courier New]BepInEx\plugins[/font] folder.
+[list]
+[*]The plugins folder will not exist until the game is run and exited after installing BepInEx.
+[/list]
 [/list]
  
 [b][size=5]Enjoy my mods?[/size][/b] 
