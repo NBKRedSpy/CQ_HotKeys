@@ -53,33 +53,35 @@ Note that `AlphaX` means the normal number keys.
 This mod requires BepInEx 5.4.23.5.  Do not use 6.x versions of BepInEx as they are not compatible with this mod.
 
 ## BepInEx
-If you are not famialar with BepInEx, this section covers the how to install it and mods.
-
-BepInEx can be installed manually or with the BepInExInstaller from my Github Repo.
+If you are not familiar with BepInEx, this section covers the how to install it and mods.
 
 ## Finding Game's Install Folder
 For Steam, right click the game in your library, then click Manage > Browse local Files.
 
 See https://github.com/NBKRedSpy/BepInExInstaller?tab=readme-ov-file#finding-the-games-folder for GoG and Epic versions.
 
-## Installing BepInEx
-
+## Installing BepInEx Manually
 Download BepInEx https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip
 
 Extract the zip file and place the contents in the game's install folder.
 **Important:** Make sure the BepInEx folder is in the same folder as the game's executable.  
-It must *not* be in a sub folder such as `./BepInEx_win_x64_5.4.23.5/BepInEx`.  This is a common issue.
+It must *not* be in a sub folder such as `./BepInEx_win_x64_5.4.23.5/BepInEx`.  This is a common install issue.
 
 Run the game once to generate the necessary configuration files and folders within the `BepInEx` directory.
 
 ## Mod Installation
 
-1.  Download the latest `CardQuestHotkeys.zip` release.  
+1.  Download the latest `HotKeys.zip` release.  
 2.  Extract the zip file.
-3.  Place the `CardQuestHotkeys.dll` file into the `BepInEx\plugins` folder.
+3.  Place the `HotKeys` folder into the `BepInEx\plugins` folder.
 
-# Source Code
-The source code can be found at https://github.com/NBKRedSpy/CQ_Hotkeys
-
+# Enjoy my mods?
 If you enjoy my mods and want to buy me a coffee, check out my [Ko-Fi](https://ko-fi.com/nbkredspy71915) page.
 Thanks!
+
+# Credits
+This doc was translated from markdown to Nexus's mods proprietary BBCode with https://github.com/NBKRedSpy/MarkdownToNexusMods.
+
+# Source Code
+The source code for this mod can be found at https://github.com/NBKRedSpy/CQ_Hotkeys
+

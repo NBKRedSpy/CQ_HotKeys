@@ -4,7 +4,7 @@ Adds hotkeys to the game similar to other card based games.
  
 Note that this uses the well known BepInEx mod loader and is required by this mod to run.  See the [font=Courier New]installation[/font] section.
  
-[img]https://github.com/NBKRedSpy/CQ_Hotkeys/media/HotkeyExample.png[/img]
+[img]https://raw.githubusercontent.com/NBKRedSpy/CQ_HotKeys/refs/heads/main/media/HotkeyExample.png[/img]
  
 Hotkeys are listed in [font=Courier New]Hotkeys Configuration[/font] section below.
  
@@ -82,9 +82,7 @@ This mod requires BepInEx 5.4.23.5.  Do not use 6.x versions of BepInEx as they 
  
 [b][size=4]BepInEx[/size][/b] 
  
-If you are not famialar with BepInEx, this section covers the how to install it and mods.
- 
-BepInEx can be installed manually or with the BepInExInstaller from my Github Repo.
+If you are not familiar with BepInEx, this section covers the how to install it and mods.
  
 [b][size=4]Finding Game's Install Folder[/size][/b] 
  
@@ -92,26 +90,32 @@ For Steam, right click the game in your library, then click Manage > Browse loca
  
 See [url=https://github.com/NBKRedSpy/BepInExInstaller?tab=readme-ov-file#finding-the-games-folder]https://github.com/NBKRedSpy/BepInExInstaller?tab=readme-ov-file#finding-the-games-folder[/url] for GoG and Epic versions.
  
-[b][size=4]Installing BepInEx[/size][/b] 
+[b][size=4]Installing BepInEx Manually[/size][/b] 
  
 Download BepInEx [url=https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip]https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip[/url]
  
 Extract the zip file and place the contents in the game's install folder.
 [b]Important:[/b] Make sure the BepInEx folder is in the same folder as the game's executable.
-It must [i]not[/i] be in a sub folder such as [font=Courier New]./BepInEx_win_x64_5.4.23.5/BepInEx[/font].  This is a common issue.
+It must [i]not[/i] be in a sub folder such as [font=Courier New]./BepInEx_win_x64_5.4.23.5/BepInEx[/font].  This is a common install issue.
  
 Run the game once to generate the necessary configuration files and folders within the [font=Courier New]BepInEx[/font] directory.
  
 [b][size=4]Mod Installation[/size][/b] 
 [list=1]
-[*]Download the latest [font=Courier New]CardQuestHotkeys.zip[/font] release.
+[*]Download the latest [font=Courier New]HotKeys.zip[/font] release.
 [*]Extract the zip file.
-[*]Place the [font=Courier New]CardQuestHotkeys.dll[/font] file into the [font=Courier New]BepInEx\plugins[/font] folder.
+[*]Place the [font=Courier New]HotKeys[/font] folder into the [font=Courier New]BepInEx\plugins[/font] folder.
 [/list]
  
-[b][size=5]Source Code[/size][/b] 
- 
-The source code can be found at [url=https://github.com/NBKRedSpy/CQ_Hotkeys]https://github.com/NBKRedSpy/CQ_Hotkeys[/url]
+[b][size=5]Enjoy my mods?[/size][/b] 
  
 If you enjoy my mods and want to buy me a coffee, check out my [url=https://ko-fi.com/nbkredspy71915]Ko-Fi[/url] page.
 Thanks!
+ 
+[b][size=5]Credits[/size][/b] 
+ 
+This doc was translated from markdown to Nexus's mods proprietary BBCode with [url=https://github.com/NBKRedSpy/MarkdownToNexusMods]https://github.com/NBKRedSpy/MarkdownToNexusMods[/url].
+ 
+[b][size=5]Source Code[/size][/b] 
+ 
+The source code for this mod can be found at [url=https://github.com/NBKRedSpy/CQ_Hotkeys]https://github.com/NBKRedSpy/CQ_Hotkeys[/url]
